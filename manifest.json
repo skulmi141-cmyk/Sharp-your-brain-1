@@ -1,0 +1,26 @@
+{
+  "background_color": "#ffffff",
+  "description": "Sharp Your Mind - Memory, puzzle and maths brain games",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "Sharp your brain",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Brain",
+  "start_url": "/",
+  "theme_color": "#10152d",
+  "icons": [
+    {
+      "src": "https://skulmi141-cmyk.github.io/Sharp-your-brain-1/icons/icon-192.png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "lang": "en"
+}
